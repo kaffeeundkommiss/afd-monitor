@@ -436,3 +436,15 @@ class TestAfdKuerzel:
 
     def test_land(self):
         assert [r["wert"] for r in update.partei_rows(self.DB, r"nordrhein")] == [16.0]
+
+
+def test_zeitzone_berlin_mit_winter_und_sommerzeit():
+    """'erstellt' und Archivwoche folgen Europa/Berlin: MEZ im Winter, MESZ im Sommer.
+    Ein Lauf Sonntag 22:30 UTC im Winter liegt in Berlin noch am Sonntag (23:30) und damit in derselben Woche."""
+    from datetime import datetime, timezone
+    for tz in (update.TZ, update._Berlin()):
+        winter = datetime(2026, 11, 29, 22, 30, tzinfo=timezone.utc).astimezone(tz)
+        assert winter.isoformat(timespec="minutes") == "2026-11-29T23:30+01:00"
+        assert update.archiv_kennung(winter.isoformat(timespec="minutes")) == "2026-KW48"
+        sommer = datetime(2026, 7, 5, 22, 30, tzinfo=timezone.utc).astimezone(tz)
+        assert sommer.isoformat(timespec="minutes") == "2026-07-06T00:30+02:00"
