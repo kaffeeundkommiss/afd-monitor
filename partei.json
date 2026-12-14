@@ -96,6 +96,13 @@
       "status": "Opposition"
     },
     {
+      "spur": "Regierung in Ländern",
+      "label": "Ministerpräsident Sachsen-Anhalt (Siegmund)",
+      "von": "2026-12",
+      "bis": null,
+      "status": "laufend"
+    },
+    {
       "spur": "Vorsitz",
       "label": "Lucke/Petry/Adam",
       "von": "2013-04",
@@ -207,6 +214,14 @@
       {
         "name": "Wikipedia (en): Alternative for Germany",
         "url": "https://en.wikipedia.org/wiki/Alternative_for_Germany"
+      },
+      {
+        "name": "Landtag von Sachsen-Anhalt: Ulrich Siegmund (AfD) ist Ministerpräsident (08.12.2026)",
+        "url": "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident"
+      },
+      {
+        "name": "MDR: Ulrich Siegmund zum ersten AfD-Ministerpräsidenten Deutschlands gewählt (08.12.2026)",
+        "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/wahl-ministerpraesident-afd-linke-spd-kandidaten-cdu%2Cministerpraesidentenwahl-naht-100.html"
       }
     ],
     "vorsitz": [
@@ -280,12 +295,13 @@
   },
   "belege_hinweis": {
     "wahlen": "Zweitstimmen. Rolle: im Bundestag vertreten (Opposition) oder nicht, in der folgenden Wahlperiode. Vorsitz: Bundessprecher bzw. Bundesvorsitzende am Wahltag.",
-    "zeitleiste": "Nach Monaten gerundet. Grundsatzprogramm: Bundesparteitag Stuttgart, 30.04.–01.05.2016 (Wikipedia en; bpb: „im Mai 2016“). Die AfD war nie an einer Bundesregierung beteiligt.",
+    "zeitleiste": "Nach Monaten gerundet. Grundsatzprogramm: Bundesparteitag Stuttgart, 30.04.–01.05.2016 (Wikipedia en; bpb: „im Mai 2016“). Die AfD war nie an einer Bundesregierung beteiligt. Regierung in Ländern: Ulrich Siegmund (AfD) wurde am 08.12.2026 vom Landtag Sachsen-Anhalt im zweiten Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt (Landtag Sachsen-Anhalt, MDR); erster Ministerpräsident der AfD in einem Land. Gezeigt wird nur, wo die AfD den Regierungschef stellt; Stand 14.12.2026.",
     "vorsitz": "Die AfD wird von zwei, anfangs drei gleichberechtigten Bundessprechern geführt, seit 2022 „Bundesvorsitzende“ genannt. Ein Eintrag steht für eine Besetzung der Spitze; Wechsel durch Wahl auf Bundesparteitagen oder Austritt (Petry 2017, Meuthen 2022). Wiederwahlen ohne Personalwechsel (zuletzt Erfurt, 04.07.2026: Chrupalla 70,05 %, Weidel 81,31 %, ZDF) beginnen keine neue Besetzung. Daten 2013 und 2015 nach Wikipedia (en); Wikipedia nennt für Meuthens Amtsbeginn teils den 05.07.2015 (zweiter Parteitagstag), hier der Wahltag Petrys, 04.07.2015. Petrys Austritt: 29.09.2017 (Wikipedia en).",
     "verfassungsschutz": "Betrifft die Bundespartei. Einstufungen einzelner Landesverbände durch Landesbehörden sind nicht dargestellt. Die Einstufung ist eine Verwaltungsentscheidung, kein Parteiverbot; über ein Verbot entscheidet nur das Bundesverfassungsgericht. Stichtag 11.11.2026: keine spätere Mitteilung von VG Köln oder OVG NRW zur Sache gefunden."
   },
   "spuren": [
     "Rolle im Bund",
+    "Regierung in Ländern",
     "Vorsitz",
     "Grundsatzprogramm"
   ]
