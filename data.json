@@ -1,5 +1,5 @@
 {
-  "erstellt": "2026-12-21T08:52+01:00",
+  "erstellt": "2026-12-28T08:52+01:00",
   "partei": "AfD",
   "ebenen": [
     {
@@ -23,26 +23,31 @@
       },
       "wahlergebnis": null,
       "wahltrend": {
-        "wert": 28.3,
-        "delta": 0.6,
-        "stand": "2026-12-20"
+        "wert": 28.1,
+        "delta": -0.2,
+        "stand": "2026-12-22"
       },
       "umfragen": {
-        "stand": "2026-12-21T00:40:13+01:00",
+        "stand": "2026-12-26T13:38:24+01:00",
         "rows": [
           {
+            "institut": "Forsa",
+            "datum": "2026-12-22",
+            "wert": 28.0
+          },
+          {
             "institut": "INSA",
-            "datum": "2026-12-20",
+            "datum": "2026-12-21",
             "wert": 29.0
+          },
+          {
+            "institut": "Allensbach",
+            "datum": "2026-12-20",
+            "wert": 27.0
           },
           {
             "institut": "Verian (Emnid)",
             "datum": "2026-12-18",
-            "wert": 29.0
-          },
-          {
-            "institut": "Forsa",
-            "datum": "2026-12-15",
             "wert": 29.0
           },
           {
@@ -74,48 +79,13 @@
             "institut": "pollytix",
             "datum": "2026-12-03",
             "wert": 29.0
-          },
-          {
-            "institut": "Allensbach",
-            "datum": "2026-11-28",
-            "wert": 26.0
           }
         ]
       },
       "verlauf": {
-        "stand": "2026-12-21T00:40:13+01:00",
+        "stand": "2026-12-26T13:38:24+01:00",
         "tage": 90,
         "rows": [
-          {
-            "institut": "Forsa",
-            "datum": "2026-09-22",
-            "wert": 27.0
-          },
-          {
-            "institut": "INSA",
-            "datum": "2026-09-22",
-            "wert": 29.5
-          },
-          {
-            "institut": "Allensbach",
-            "datum": "2026-09-24",
-            "wert": 28.0
-          },
-          {
-            "institut": "Forschungsgruppe Wahlen",
-            "datum": "2026-09-25",
-            "wert": 28.0
-          },
-          {
-            "institut": "Verian (Emnid)",
-            "datum": "2026-09-25",
-            "wert": 28.0
-          },
-          {
-            "institut": "INSA",
-            "datum": "2026-09-26",
-            "wert": 29.0
-          },
           {
             "institut": "Forsa",
             "datum": "2026-09-29",
@@ -407,9 +377,24 @@
             "wert": 29.0
           },
           {
+            "institut": "Allensbach",
+            "datum": "2026-12-20",
+            "wert": 27.0
+          },
+          {
             "institut": "INSA",
             "datum": "2026-12-20",
             "wert": 29.0
+          },
+          {
+            "institut": "INSA",
+            "datum": "2026-12-21",
+            "wert": 29.0
+          },
+          {
+            "institut": "Forsa",
+            "datum": "2026-12-22",
+            "wert": 28.0
           }
         ]
       }
@@ -619,7 +604,7 @@
         "stand": null
       },
       "umfragen": {
-        "stand": "2026-12-21T00:40:13+01:00",
+        "stand": "2026-12-26T13:38:24+01:00",
         "rows": [
           {
             "institut": "Infratest dimap",
@@ -654,7 +639,7 @@
         "stand": null
       },
       "umfragen": {
-        "stand": "2026-12-21T00:40:13+01:00",
+        "stand": "2026-12-26T13:38:24+01:00",
         "rows": [
           {
             "institut": "Infratest dimap",
@@ -694,7 +679,7 @@
         "stand": null
       },
       "umfragen": {
-        "stand": "2026-12-21T00:40:13+01:00",
+        "stand": "2026-12-26T13:38:24+01:00",
         "rows": [
           {
             "institut": "Infratest dimap",
@@ -739,7 +724,7 @@
         "stand": null
       },
       "umfragen": {
-        "stand": "2026-12-21T00:40:13+01:00",
+        "stand": "2026-12-26T13:38:24+01:00",
         "rows": [
           {
             "institut": "INSA",
@@ -774,7 +759,7 @@
         "stand": null
       },
       "umfragen": {
-        "stand": "2026-12-21T00:40:13+01:00",
+        "stand": "2026-12-26T13:38:24+01:00",
         "rows": [
           {
             "institut": "Infratest dimap",
